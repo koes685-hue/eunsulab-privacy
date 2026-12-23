@@ -1,77 +1,146 @@
 ---
-title: MAJU Pause (working title) Privacy Policy
+title: Pebble & Petal Privacy Policy
 lang: en
 ---
 
-# MAJU Pause (working title) Privacy Policy
+# Pebble & Petal Privacy Policy
 
-Effective date: December 28, 2026 · Operator: 은수랩 · [한국어](../maju-pause.html)
+Effective date: December 24, 2026 · Operator: 은수랩 · [한국어](../maju-pause.html)
 
-MAJU Pause (the "app") is a short daily journal for adults. **There is no account, and nothing you write is sent to our servers.** Your records stay on your phone. We cannot see or receive them.
+Pebble & Petal (the "app") is a journal for adults to jot down how they feel each day in a few words and take a short rest. **There is no account, and your journal and flower diary (both the writing and the photos) are not sent to our servers.** What you write is stored only on your phone, and we cannot see or receive it. The only exception is Island visits: if you choose to turn it on, how your island looks and the one-line notes you leave on greeting trees are stored on our server (see section 2).
 
-The app is not a medical device or a counseling service. If you are struggling, use the app's Help button, or call: 112 (police) or 119 (ambulance) in an emergency. You can also text 119. Danuri Call Center 1577-1366 answers 24 hours a day, with counselors in many languages. The suicide prevention line 109 and the mental health crisis line 1577-0199 are also 24 hours, mostly in Korean.
+The app is not a medical device, and it is not a treatment or counseling service. If you are having a very hard time, the app's help window shows crisis lines for the country your phone is set to (for example 988 in the US and Canada, 116 123 in the UK and Ireland, 13 11 14 in Australia, 1737 in New Zealand, and 109 or 1577-0199 in Korea). In an emergency, call your local emergency number.
 
 ## 1. What stays on your phone
 
-The following is stored **only on your device** and never sent to us:
+The information below is stored **only on your device** while you use the app. It is never sent to us.
 
-- Your journal: feeling words, "feeling weather", short notes (including an unfinished draft), sleep notes, small plans, letters to yourself, rest tools you tried, kind words you wrote to yourself, notes from "right now" moments, worries you set aside (with the day to look again and the day they passed), the day you first opened the evening island stories, which episodes you read and the line you wrote after reading, and dates.
-- Memory Hill: the name and optional line for each memory place you create, lines you leave when you visit, notes you plant, lamp and flower states, and whether a place is covered. The app never asks what you lost, when or why, and keeps no count of visits. These are not reduced after 12 months; they stay until you delete them.
-- Settings and screen state: what the app calls you, reminder times, whether the lock is on, sound settings, whether Horizon lights is on and the light shape you picked, your answer about whether you have children (yes / no / prefer not to say), which child profile you linked, and small markers such as when you first saw an introduction, which evening question comes next, and when you started the stories.
+| Information | Why it is stored | When it is deleted |
+|---|---|---|
+| Your journal: the feeling words you pick, your "feeling weather", short notes you write (including an unfinished draft saved for later), rest tools and meditations you tried, kind words you said to yourself, notes written in "right now" moments, answers to evening questions, which evening island stories you read and the line you wrote after reading, and dates | So you can look back on past entries, and so the app can show your island and garden growing | Kept in full for 12 months. After that, each older month is automatically reduced on the device to a monthly summary (such as how often you picked each word) and the details are deleted |
+| Letters to yourself, worries you set aside and the day to look at them again, and how you felt after a rest tool | So you can look at them again, and so the app can remind you on the day you chose | The app keeps only the latest 100 letters, 200 worries and 500 rest-tool feelings, and deletes the oldest ones on the device first |
+| Sleep notes and small plans | So you can look back at how things have been going | Kept until you delete them |
+| Flower diary (a short note for the day, up to 2 photos you choose, the flower you planted and how much it has grown), and the days you placed stones, wind chimes, lanterns or bricks along with the feeling names you chose | So you can look back on past days, and so the app can show your island growing. Only the photos you pick are copied into the app, and they are never sent to a server | When you delete them or delete the app |
+| Memory Hill: the name and one line for each memory place you create, notes you leave when you visit, notes you plant, the state of lamp and flower pictures, and whether a place is covered | So you can remember someone you have lost or a time that has passed. The app never asks what you lost, when or why, and it does not keep a count of your visits | Not included in the 12-month automatic cleanup. Kept until you delete them yourself, and deleted when you delete the app |
+| App settings and screen state: what the app calls you instead of your name, reminder times, whether the lock is on, sound settings, whether Horizon lights is on and the light shape you picked, your answer to whether you have children (yes / no / prefer not to say), the child marker of the linked children's app, the day you first saw the introduction, which evening question comes next, the day you started the stories, and flowers you placed at neighbor spots | To tailor the app to you | When you delete them or delete the app |
+| The result of checking your entries for words that suggest you may be in danger | So the app can show help numbers first if it sees words of distress. The check runs only on the device, and the app tells no one | Same as above |
 
-Journal entries (check-ins, notes, rest tools and meditations) are kept in detail for 12 months. After that, each older month is reduced on the device to a short summary (such as how often you picked each word) and the details are deleted automatically. Letters to yourself, set-aside worries and how-it-felt notes after rest tools are capped at the latest 100, 200 and 500 respectively; sleep notes and small plans stay until you delete them.
-- A check for words that suggest you may be in danger, so the app can show crisis numbers first. The check runs on the device, and the app tells no one.
+All records are deleted immediately when you delete them or delete the app.
 
-Your journal may contain information about your mental health. It never leaves your device, and we do not collect or process it.
+Your journal may include information about your health, including your mental health. It never leaves your device, and we do not collect or process it.
 
 ## 2. What we receive
 
-**We never receive your records.** The app has no accounts, ads, advertising ID, analytics, location tracking or camera use, and it has no feature that sends your records over the internet.
+We do not receive your journal or your flower diary. The app has no accounts, ads, advertising identifier (advertising ID), analytics tools, location collection or camera use, and it has no feature that sends your journal or flower diary over the internet.
 
-**Horizon lights at the Evening bell (optional, off by default):** only if you turn it on and agree, and only from 10 p.m. (Korea time) for ten minutes while the Evening bell screen is open, the app sends a signal about every 30 seconds. It says that one person is here, which light shape you picked (lamp, candle, firefly or star, a matter of taste, not feelings), and, only when you send a greeting, the number of that greeting (a wordless lamp greeting or one of the app's fixed phrases). It contains no name, writing, journal, feelings or device details. We only count signals in 30-second slots to show lights and greetings to others, and we do not store the signal or your IP address. If very few people are there, others may be able to tell which light or greeting you chose. If you leave it off, we receive nothing.
+**Island visits (optional, off by default):** available only to people aged 14 or older (confirmed on the consent screen before you turn it on). Only if you agree and turn it on, we store the information below on our server. We never receive your name, phone number or email address.
 
-**Subscriptions (optional):** Apple or Google handles payment with your store account. The app only checks on the device whether you are subscribed; we never receive card or payment details. We see only the stores' sales reports (for example country and amount), which do not tell us who bought. If you cancel, records you already made are not deleted or locked. The app stores (Apple, Google) may process their own data, such as downloads and crash reports, under their own policies.
+- A random number created by the app when you first turn it on, which is not linked to your name or contact details
+- How your island looks: the island shape you chose (one of seven), the kinds of items you placed and their order, the kinds of flowers, where they are and how much they have grown, and the places you have opened and the place currently on display. **Your diary writing, photos, the feeling names you chose and your day-by-day records are not sent.**
+- Invite codes, and who your neighbors are and who you have blocked
+- Each one-line note (up to 30 characters) you leave on the greeting tree of someone else's island, the item from nature you chose with it, and the date you left it (no time of day)
+- Reports (which note was reported and why)
 
-## 3. Phone features we use
+How we use it: to show your island and your greetings to the neighbors you invited, to filter out abusive words and contact details, and to handle reports. Before a note is saved, it is automatically checked for harsh words, contact details and words that suggest danger. If a note clearly refers to self-harm, it is not saved, and the person who wrote it is shown help numbers.
 
-- **Face ID / fingerprint lock (optional):** your phone's operating system handles this. We never receive your face or fingerprint data.
-- **Reminders (optional):** local notifications at the morning and evening times you choose, for example "Leave today in one line?". Reminders never include what you wrote.
-- **Vibration:** keeps the rhythm for breathing exercises.
+How long we keep it: notes are deleted automatically after 365 days (or right away if the person who received a note hides it, or the person who wrote it deletes it). An island that has not been opened even once in 12 months is deleted entirely. Report records are deleted 90 days after they are handled. Your block list is kept until you delete it. Your IP address is used briefly to block excessive requests and is not stored.
 
-## 4. Sharing with other MAJU apps on the same phone (optional)
+Stopping: tap "Delete all neighbor-island data" on the Neighbor islands screen, and your island, the notes you wrote, the notes left on your island, and your invites, neighbors and blocks are deleted from the server right away. Tapping "Erase all records on this device" in Settings also deletes the same information from the server (if you are offline, the app tells you and you can try again). Any report you made is unlinked from you right away; only the report itself is handled, kept for up to 90 days and then deleted.
 
-If the children's app MAJU Village is on the same phone, and only if you turn this on: (a) one picture of today's "feeling weather" can appear on your child's calendar, but not on days when your note or letter contains distressing words; (b) you and your child can exchange one short reply chosen from a fixed list; (c) the app reads the list of child profiles (nickname and an internal ID) that MAJU Village shares so you can pick a child. Nothing you write, no feeling words and nothing from Memory Hill is shared. This stays between MAJU apps on the same phone and never goes online. You can turn it off and clear it in Settings.
+**Horizon lights at the Evening bell (optional, off by default):** only if you turn it on in Settings and agree, and only while the Evening bell screen is open during the ten minutes from 10 p.m. (Korea time), the app sends the signal below about once every 30 seconds.
+
+- A signal saying that one person is here right now
+- The light shape you picked (lamp, candle, firefly or star; a matter of taste, unrelated to your feelings)
+- Only when you send a greeting, the number of that greeting (a wordless lamp greeting, or one of the app's fixed short phrases)
+
+The signal contains no name, nothing you wrote, no journal, no information about your feelings and no device information. We use the signals only to count them in 30-second slots and show them to other users as lights and greetings, and we do not store the signals or your IP address. If only a few people are on the Evening bell screen at that time, other users may be able to tell which light shape or greeting you chose. If you do not turn this feature on, we receive nothing.
+
+**Subscriptions (paid, optional):** payment is handled by Apple (App Store) or Google (Google Play) through your store account. The app only checks, on the device, the subscription status the store provides, and it never receives payment details such as card numbers. We see only the sales statistics the stores give to sellers (such as country and amount), in a form that does not tell us who bought. If you cancel your subscription, the records you have already made are not deleted or locked. Keep this place (a one-time purchase) is also paid through Apple, and the app only checks on the device whether you have bought it. Payment details never come to us.
+
+The app stores (Apple App Store, Google Play) may process their own information, such as download counts and crash reports, under their own policies. That processing is covered by each company's privacy policy.
+
+## 3. Phone features (permissions) we use
+
+- **Face ID / fingerprint lock (optional):** used to confirm it is you when you open the app. Your phone's operating system handles your face and fingerprint data; neither the app nor we receive it.
+- **Reminders (optional):** notifications that go off on your phone at the morning and evening times you choose (for example, "Leave today in one line?"). Reminder text never includes what you wrote.
+- **Vibration:** used to keep the rhythm in breathing exercises.
+
+## 4. Sharing with other Maju apps on the same phone (optional)
+
+Only if the children's app 마주 마을 is installed on the same phone and you turn this on yourself, the following is exchanged:
+
+- **One picture of today's "feeling weather"** that you choose is shown on the calendar in your child's app. It is not sent on days when your note or letter contains words of distress.
+- **One short reply**, chosen from a fixed list, can be exchanged with the child's app.
+- To let you pick which child to send to, the app reads **the list of child markers and nicknames** that the child's app makes available.
+
+Nothing you write, no feeling words and nothing from Memory Hill is shared. This information moves only between Maju apps on the same phone and never goes online. You can turn it off and clear it in Settings at any time.
 
 ## 5. Backups (made by you)
 
-In Settings you can create a backup file encrypted with a password you choose, then save it wherever you like. Memory Hill is included in the backup file. We never receive the file or the password, so we cannot recover a lost password. On Android, records are not included in the automatic device backup. On iPhone: if iCloud device backup is on, app records may be stored in your Apple account backup, which is managed by Apple. This is what lets you restore records on a new phone or after reinstalling.
+In Settings, "Make a backup file" lets you turn your records into **a file encrypted with a password you choose**, and save it wherever you like (your own cloud storage, email and so on). Memory Hill is included in the backup file. Flower diary photos are included both in the backup file and in iPhone's iCloud device backup. We never receive the file or the password, so if you lose the password, we cannot recover it for you.
 
-## 6. Sharing, processors, transfers abroad
+- Android: app records are not included in the phone's automatic backup.
+- iPhone: if iCloud device backup is on, app records may be saved in your Apple account backup. This backup is managed by Apple. It is what lets you restore your records when you switch phones or reinstall the app.
 
-We do not share your personal information with third parties. Only if you turn on Horizon lights, we use Cloudflare, Inc. (United States) to deliver and count the signals, so the signal and your IP address are briefly processed abroad at 10:00–10:10 p.m. We do not record them; Cloudflare's handling follows its own privacy policy. You can refuse by turning Horizon lights off; everything else keeps working. If it stays off, nothing is processed or transferred.
+## 6. Sharing with third parties, processors and transfers abroad
 
-## 7. Deleting your data
+We do not provide your personal information to third parties. Only if you turn on Island visits or Horizon lights at the Evening bell, we have the processing below done on our behalf, and this involves transferring information abroad.
 
-To delete one day's journal record, open the calendar, tap the date, tap "Erase this record" and confirm. Letters, worries, sleep notes and plans are removed with "erase all" below. On Memory Hill, each place can be deleted (confirmed twice, cannot be undone) or covered (hidden, not deleted), and each line you left can be deleted. To delete everything, go to Settings, tap "Erase all records on this device", then confirm. Your records and settings are deleted immediately and cannot be restored; only the app lock setting stays, so the app is never left unlocked. Deleting the app also deletes its records. Please delete any backup files you saved yourself.
+| | Island visits | Horizon lights at the Evening bell |
+|---|---|---|
+| Recipient | Cloudflare, Inc. | Cloudflare, Inc. |
+| Country | United States | United States |
+| What they do for us | Store and deliver Island visits information (Cloudflare Workers and D1) | Deliver Evening bell signals and count them in 30-second slots |
+| Information transferred | The Island visits information listed in section 2 (the random number, how your island looks, invites, neighbors and blocks, greeting tree notes with their item from nature and date, and reports), plus your IP address when a request is made (not stored) | The signal (including the light shape and greeting number) and your IP address when the signal is sent. We do not record them |
+| When and how | Over an encrypted connection (HTTPS) when you use the feature | If you turned it on, over an encrypted connection (HTTPS) between 10:00 and 10:10 p.m. |
+| Retention | The same as the retention periods in section 2 | We do not keep it. Cloudflare's handling follows Cloudflare's privacy policy |
+| How to refuse | Don't turn on Island visits, or stop by using "Delete all neighbor-island data". Nothing is sent and your data is deleted from the server; all other features keep working | Turn off Horizon lights in Settings. No signal is sent, and all other features keep working |
 
-## 8. Your rights and security
+If you turn on neither feature, we receive no personal information, and nothing is processed on our behalf or transferred abroad.
 
-You can view and delete your records at any time inside the app. Records stay on the device, the optional lock protects the app, backups are encrypted, and the camera and advertising ID are blocked.
+## 7. How to delete your information
 
-## 9. Cookies
+- **One entry:** on the records (calendar) screen, tap a date, tap "Delete this entry" and confirm once more. That day's journal entry is deleted and cannot be restored. Letters, worries, sleep notes and plans are deleted with "All records" below.
+- **Automatic cleanup:** the app cleans up on the device automatically, as described in the table in section 1. Memory Hill is never deleted automatically.
+- **Memory Hill:** for each place you can choose "Delete" (confirmed twice, cannot be undone) or "Cover for a while" (hidden from view, not deleted), and you can delete the notes you left one line at a time.
+- **All records:** go to Settings, tap "Erase all records on this device" and confirm once more. Your records and settings are deleted from the device right away and cannot be restored. Only the app lock setting stays, so the app is never left unlocked.
+- **Island visits:** tap "Delete all neighbor-island data" on the Neighbor islands screen, or "Erase all records on this device" in Settings, and your island and related information are deleted from the server right away. You can also delete the notes you left one at a time.
+- **Deleting the app** also deletes the app's records on your device. Please delete your Island visits information on the server with one of the two buttons above before you delete the app (otherwise it is deleted when the retention periods in section 2 run out). Please delete any backup files you saved yourself.
 
-This app and this page use no cookies or trackers.
+## 8. Your rights
 
-## 10. Children
+You can view and delete your records at any time. Because all your records are on your device, you can do this right in the app. Wherever you live, you can also ask us to access, correct or delete any information we hold about you, and we do not sell or share your personal information. For any questions, please contact us using the details below.
 
-This app is for adults. It is not intended for children under 14.
+## 9. How we keep your information safe
 
-## 11. Contact
+- Your journal and flower diary are stored only on your device, with no server involved.
+- Island visits information is exchanged only over encrypted connections, and it is not linked to your name or contact details.
+- You can turn on the app lock (Face ID, fingerprint or your phone passcode).
+- Backup files are encrypted.
+- The app does not use an advertising ID and does not use the camera. For the flower diary, the app uses only the photos you pick from your photo library.
 
-Privacy officer: Representative of 은수랩 · koes685@gmail.com
+## 10. Cookies and tracking
 
-You may also contact the Personal Information Dispute Mediation Committee (1833-6972), the KISA Privacy Report Center (118), the Supreme Prosecutors' Office (1301), or the Korean National Police Agency cyber bureau (182).
+The app and this page do not use cookies or tracking tools.
 
-## 12. Changes
+## 11. Children
 
-We will post changes here and in the app 7 days before they take effect. If we ever add a feature that sends information to us, such as connecting with other people, we will update this policy and ask for your consent before it is turned on.
+This app is for adults and is not directed to children. It is not intended for anyone under 14 (this includes children under 13, as defined by COPPA), and Island visits can be used only by people aged 14 or older.
+
+## 12. Contact (privacy officer)
+
+- Privacy officer: Representative of 은수랩
+- Email: koes685@gmail.com
+
+You can also report a privacy violation or ask for advice from these Korean organizations:
+
+- Personal Information Dispute Mediation Committee: 1833-6972 (www.kopico.go.kr)
+- Personal Information Infringement Report Center (KISA): 118 (privacy.kisa.or.kr)
+- Supreme Prosecutors' Office: 1301 (www.spo.go.kr)
+- Korean National Police Agency: 182 (ecrm.police.go.kr)
+
+## 13. Changes to this policy
+
+If this policy changes, we will post a notice on this page and in the app 7 days before the change takes effect. For the features that send information to us (Island visits and Horizon lights at the Evening bell), we ask for your separate consent before they are turned on.
+
+- About test versions: the names and contact details of people who join a test are handled separately under the test consent form and are deleted within one week after the test ends. App records do not come to us, even during a test.
