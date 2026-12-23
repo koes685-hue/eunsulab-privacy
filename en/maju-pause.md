@@ -125,7 +125,7 @@ The app and this page do not use cookies or tracking tools.
 
 ## 11. Children
 
-This app is for adults and is not directed to children. It is not intended for anyone under 14 (this includes children under 13, as defined by COPPA), and Island visits can be used only by people aged 14 or older.
+This app is for people aged 13 and older. Your feeling records and flower diary are stored only on your device. Island visits and sign-in are available only to people aged 14 or older.
 
 ## 12. Contact (privacy officer)
 

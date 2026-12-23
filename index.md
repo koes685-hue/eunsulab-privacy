@@ -22,7 +22,7 @@ lang: ko
 
 은수랩의 세 앱은 모두 **회원 가입이 없고, 일기·사진·마음 기록을 운영자의 서버로 보내지 않습니다.** 「페블 앤 페탈(Pebble & Petal)」에서 이용자가 직접 켠 기능(섬 놀러 가기, 저녁 종 수평선 불빛)만 정해진 정보를 서버로 보냅니다. 앱마다 아래 안내를 읽어 주세요.
 
-- [페블 앤 페탈(Pebble & Petal)](maju-pause.html): 어른 · [English](en/maju-pause.html)
+- [페블 앤 페탈(Pebble & Petal)](maju-pause.html): 만 13세 이상 · [English](en/maju-pause.html)
 - [첫 얼굴](first-face.html): 0~3세 아기와 보호자
 - [마주 마을](maju-village.html): 4~10세 아이와 보호자
 
