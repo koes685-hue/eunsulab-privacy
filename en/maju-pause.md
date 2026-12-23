@@ -7,7 +7,7 @@ lang: en
 
 Effective date: December 24, 2026 · Operator: 은수랩 · [한국어](../maju-pause.html)
 
-Pebble & Petal (the "app") is a journal for adults to jot down how they feel each day in a few words and take a short rest. **You can use the app without an account, and your journal and flower diary (both the writing and the photos) are not sent to our servers.** What you write is stored only on your phone, and we cannot see or receive it. Only if you choose to turn on Island visits, or choose to sign in, is the information in section 2 stored on our server.
+Pebble & Petal (the "app") is a journal for adults to jot down how they feel each day in a few words and take a short rest. **You can use the app without an account, and your journal and flower diary (both the writing and the photos) are not sent to our servers.** What you write is stored only on your phone, and we cannot see or receive it. Only if you choose to turn on Island visits, sign in or go into the Night Room is the information in section 2 sent to our server.
 
 The app is not a medical device, and it is not a treatment or counseling service. If you are having a very hard time, the app's help window shows crisis lines for the country your phone is set to (for example 988 in the US and Canada, 116 123 in the UK and Ireland, 13 11 14 in Australia, 1737 in New Zealand, and 109 or 1577-0199 in Korea). In an emergency, call your local emergency number.
 
@@ -45,14 +45,19 @@ How we use it: to show your island and your greetings to the neighbors you invit
 
 How long we keep it: notes are deleted automatically after 365 days (or right away if the person who received a note hides it, or the person who wrote it deletes it). An island that has not been opened even once in 12 months is deleted entirely. Report records are deleted 90 days after they are handled. Your block list is kept until you delete it. Your IP address is used briefly to block excessive requests and is not stored.
 
-Stopping: tap "Delete all neighbor-island data" on the Neighbor islands screen, and your island, the notes you wrote, the notes left on your island, and your invites, neighbors and blocks are deleted from the server right away. Tapping "Erase all records on this device" in Settings also deletes the same information from the server (if you are offline, the app tells you and you can try again). Any report you made is unlinked from you right away; only the report itself is handled, kept for up to 90 days and then deleted. If your island was blocked for breaking the rules, we keep only the random number for 1 year after last use, to prevent re-joining.
+Stopping: tap "Delete all neighbor-island data" under "Neighbor island settings" on the Neighbor islands screen, and your island, the notes you wrote, the notes left on your island, and your invites, neighbors and blocks are deleted from the server right away. Tapping "Erase all records on this device" in Settings also deletes the same information from the server (if you are offline, the app tells you and you can try again). Any report you made is unlinked from you right away; only the report itself is handled, kept for up to 90 days and then deleted. If your island was blocked for breaking the rules, we keep only the random number for 1 year after last use, as a record of the block.
 
 **Sign-in (optional, off by default):** Only for people 14 or older. Every feature of the app, including subscriptions, works without signing in. Signing in keeps your neighbor island and neighbors when you change phones or reinstall, using Apple, Google or Kakao, whichever you choose.
 - What we receive: one user identifier that the provider gives to this app. We store it only as a one-way value (HMAC) linked to your island number. **We do not request or receive your name, email, phone number, profile photo or friend list.**
 - What we keep to disconnect you: for Sign in with Apple, the refresh token Apple issues; for Kakao, your Kakao member number. Both are stored encrypted and used only to ask the provider to disconnect this app when you remove sign-in or delete your account. For Google, we give back the access right right after sign-in and keep nothing.
 - One-time sign-in tickets work for 10 minutes only. They are deleted as soon as they are used, or within a day after they expire.
 - How long we keep it: until you remove sign-in or delete your island data. If an island is deleted after 12 months without being opened, its sign-in links are deleted too and the providers are asked to disconnect. If an island was blocked for breaking the rules, we keep only the one-way identifier and island number for 1 year after last use, to prevent re-joining, and then delete them.
-- Stopping: Settings → "Sign in (optional)" → "Remove sign-in" (keeps your island) or "Delete account" (removes sign-in links and all Island visits information above from our server). "Delete all neighbor-island data" and "Erase all records on this device" also remove sign-in links and ask the providers to disconnect. You can also disconnect this app in each provider's account settings.
+- Stopping: Settings → "My records" → "Sign in (optional)" → "Remove sign-in" (keeps your island) or "Delete account" (removes sign-in links and all Island visits information above from our server). "Delete all neighbor-island data" and "Erase all records on this device" also remove sign-in links and ask the providers to disconnect. You can also disconnect this app in each provider's account settings.
+
+**Night Room (optional):** available only to people aged 14 or older. It is used only if you have given the same consent as for Island visits and you choose to go in between 10 and 11 p.m. (your device's time). There is nowhere to send writing, names or photos; you share only the animal you chose and ready-made phrases and gestures.
+- Used only while you are in the room, not stored: your device's time zone, how your chosen animal looks, where you are in the room, the numbers of the ready-made phrases and gestures, and your "Sit alone" and "Hide this person" choices. People on the same screen see your animal, your place, your phrases and gestures, along with a random number used only for that night. They never see your island number, and the random number changes every night. We do not store your IP address either.
+- Stored: a report (the reason chosen, the island numbers of the person reporting and the person reported, up to 10 of the last phrase and gesture numbers between the two that night, the map and the date) is kept for up to 90 days after we handle it. A record that someone is blocked from the Night Room (island number and date) is kept for up to 1 year. If two different people report someone, that person is blocked first, and we then review it and keep or lift the block.
+- Stopping: tap "Go to sleep" to leave right away. "Delete all neighbor-island data" or "Erase all records on this device" deletes the block record and removes your island number from any report. The numbers you chose to hide are used by the server while you are in the room and noted on your phone (replaced the next time you hide someone on another night).
 
 **Horizon lights at the Evening bell (optional, off by default):** only if you turn it on in Settings and agree, and only while the Evening bell screen is open during the ten minutes from 10 p.m. (Korea time), the app sends the signal below about once every 30 seconds.
 
@@ -91,21 +96,21 @@ In Settings, "Make a backup file" lets you turn your records into **a file encry
 
 ## 6. Sharing with third parties, processors and transfers abroad
 
-We do not provide your personal information to third parties. Only if you turn on Island visits or Horizon lights at the Evening bell, we have the processing below done on our behalf, and this involves transferring information abroad.
+We do not provide your personal information to third parties. Only if you turn on Island visits or Horizon lights at the Evening bell, or go into the Night Room, we have the processing below done on our behalf, and this involves transferring information abroad.
 
-| | Island visits | Horizon lights at the Evening bell |
-|---|---|---|
-| Recipient | Cloudflare, Inc. | Cloudflare, Inc. |
-| Country | United States | United States |
-| What they do for us | Store and deliver Island visits information (Cloudflare Workers and D1) | Deliver Evening bell signals and count them in 30-second slots |
-| Information transferred | The Island visits information listed in section 2 (the random number, how your island looks, invites, neighbors and blocks, greeting tree notes with their item from nature and date, and reports; if you signed in, the values in "Sign-in" in section 2: the one-way identifier and the encrypted disconnect value), plus your IP address when a request is made (not stored) | The signal (including the light shape and greeting number) and your IP address when the signal is sent. We do not record them |
-| When and how | Over an encrypted connection (HTTPS) when you use the feature | If you turned it on, over an encrypted connection (HTTPS) between 10:00 and 10:10 p.m. |
-| Retention | The same as the retention periods in section 2 | We do not keep it. Cloudflare's handling follows Cloudflare's privacy policy |
-| How to refuse | Don't turn on Island visits, or stop by using "Delete all neighbor-island data". Nothing is sent and your data is deleted from the server; all other features keep working | Turn off Horizon lights in Settings. No signal is sent, and all other features keep working |
+| | Island visits | Night Room | Horizon lights at the Evening bell |
+|---|---|---|---|
+| Recipient | Cloudflare, Inc. | Cloudflare, Inc. | Cloudflare, Inc. |
+| Country | United States | United States | United States |
+| What they do for us | Store and deliver Island visits information (Cloudflare Workers and D1) | Deliver Night Room signals in real time, and store reports and blocks (Cloudflare Workers, Durable Objects and D1) | Deliver Evening bell signals and count them in 30-second slots |
+| Information transferred | The Island visits information listed in section 2 (the random number, how your island looks, invites, neighbors and blocks, greeting tree notes with their item from nature and date, and reports; if you signed in, the values in "Sign-in" in section 2: the one-way identifier and the encrypted disconnect value), plus your IP address when a request is made (not stored) | The information listed under "Night Room" in section 2, and your IP address (not stored) | The signal (including the light shape and greeting number) and your IP address when the signal is sent. We do not record them |
+| When and how | Over an encrypted connection (HTTPS) when you use the feature | While you are in the Night Room, over an encrypted connection | If you turned it on, over an encrypted connection (HTTPS) between 10:00 and 10:10 p.m. |
+| Retention | The same as the retention periods in section 2 | Signals are not kept. Reports and blocks are kept for the periods in section 2 | We do not keep it. Cloudflare's handling follows Cloudflare's privacy policy |
+| How to refuse | Don't turn on Island visits, or stop by using "Delete all neighbor-island data". Nothing is sent and your data is deleted from the server; all other features keep working | Don't go into the Night Room. Nothing is sent, and all other features keep working | Turn off Horizon lights in Settings. No signal is sent, and all other features keep working |
 
 **Sign-in providers:** Apple Inc. (US), Google LLC (US) and Kakao Corp. (Korea) handle the sign-in screens only when you choose them, under their own privacy policies. We do not pass your data to them, apart from returning the identifier or token they issued when asking them to disconnect.
 
-If you use none of these features (Island visits, sign-in, Horizon lights at the Evening bell), we receive no personal information, and nothing is processed on our behalf or transferred abroad.
+If you use none of these features (Island visits, sign-in, Night Room, Horizon lights at the Evening bell), we receive no personal information, and nothing is processed on our behalf or transferred abroad.
 
 ## 7. How to delete your information
 
@@ -113,8 +118,8 @@ If you use none of these features (Island visits, sign-in, Horizon lights at the
 - **Automatic cleanup:** the app cleans up on the device automatically, as described in the table in section 1. Memory Hill is never deleted automatically.
 - **Memory Hill:** for each place you can choose "Delete" (confirmed twice, cannot be undone) or "Cover for a while" (hidden from view, not deleted), and you can delete the notes you left one line at a time.
 - **All records:** go to Settings, tap "Erase all records on this device" and confirm once more. Your records and settings are deleted from the device right away and cannot be restored. Only the app lock setting stays, so the app is never left unlocked.
-- **Island visits:** tap "Delete all neighbor-island data" on the Neighbor islands screen, or "Erase all records on this device" in Settings, and your island and related information are deleted from the server right away. You can also delete the notes you left one at a time.
-- **Sign-in:** Settings → "Sign in (optional)" → "Delete account" or "Remove sign-in". Please do this before you delete the app.
+- **Island visits:** tap "Delete all neighbor-island data" under "Neighbor island settings" on the Neighbor islands screen, or "Erase all records on this device" in Settings, and your island and related information are deleted from the server right away. You can also delete the notes you left one at a time.
+- **Sign-in:** Settings → "My records" → "Sign in (optional)" → "Delete account" or "Remove sign-in". Please do this before you delete the app.
 - **Deleting the app** also deletes the app's records on your device. Please delete your Island visits information on the server with one of the two buttons above before you delete the app (otherwise it is deleted when the retention periods in section 2 run out). Please delete any backup files you saved yourself.
 
 ## 8. Your rights
@@ -135,7 +140,7 @@ The app and this page do not use cookies or tracking tools.
 
 ## 11. Children
 
-This app is for people aged 13 and older. Your feeling records and flower diary are stored only on your device. Island visits and sign-in are available only to people aged 14 or older.
+This app is for people aged 13 and older. Your feeling records and flower diary are stored only on your device. Island visits, sign-in and the Night Room are available only to people aged 14 or older.
 
 ## 12. Contact (privacy officer)
 
@@ -151,6 +156,6 @@ You can also report a privacy violation or ask for advice from these Korean orga
 
 ## 13. Changes to this policy
 
-If this policy changes, we will post a notice on this page and in the app 7 days before the change takes effect. For the features that send information to us (Island visits, sign-in and Horizon lights at the Evening bell), we ask for your separate consent before they are turned on.
+If this policy changes, we will post a notice on this page and in the app 7 days before the change takes effect. For the features that send information to us (Island visits and the Night Room, sign-in, and Horizon lights at the Evening bell), we ask for your separate consent before they are turned on.
 
 - About test versions: the names and contact details of people who join a test are handled separately under the test consent form and are deleted within one week after the test ends. App records do not come to us, even during a test.
