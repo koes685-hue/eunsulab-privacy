@@ -5,9 +5,9 @@ lang: en
 
 # Pebble & Petal Privacy Policy
 
-Effective date: December 24, 2026 · Operator: 은수랩 · [한국어](../maju-pause.html)
+Effective date: December 25, 2026 · Operator: 은수랩 · [한국어](../maju-pause.html)
 
-Pebble & Petal (the "app") is a journal for adults to jot down how they feel each day in a few words and take a short rest. **You can use the app without an account, and your journal and flower diary (both the writing and the photos) are not sent to our servers.** What you write is stored only on your phone, and we cannot see or receive it. Only if you choose to turn on Island visits, sign in or go into the Night Room is the information in section 2 sent to our server.
+Pebble & Petal (the "app") is a journal for writing down how you feel each day and taking a short rest. **You can use the app without an account, and your journal and flower diary (both the writing and the photos) are not sent to our servers.** What you write is stored only on your phone, and we cannot see or receive it. Only if you choose to turn on Island visits, sign in or go into the Night Room is the information in section 2 sent to our server.
 
 The app is not a medical device, and it is not a treatment or counseling service. If you are having a very hard time, the app's help window shows crisis lines for the country your phone is set to (for example 988 in the US and Canada, 116 123 in the UK and Ireland, 13 11 14 in Australia, 1737 in New Zealand, and 109 or 1577-0199 in Korea). In an emergency, call your local emergency number.
 
@@ -17,11 +17,11 @@ The information below is stored **only on your device** while you use the app. I
 
 | Information | Why it is stored | When it is deleted |
 |---|---|---|
-| Your journal: the feeling words you pick, your "feeling weather", short notes you write (including an unfinished draft saved for later), rest tools and meditations you tried, kind words you said to yourself, notes written in "right now" moments, answers to evening questions, which evening island stories you read and the line you wrote after reading, and dates | So you can look back on past entries, and so the app can show your island and garden growing | Kept in full for 12 months. After that, each older month is automatically reduced on the device to a monthly summary (such as how often you picked each word) and the details are deleted |
+| Your journal: the feeling words you pick, your "feeling weather", notes you write and drawings you make in your diary (including an unfinished draft saved for later), rest tools and meditations you tried, kind words you said to yourself, notes written in "right now" moments, answers to evening questions, which evening island stories you read and the line you wrote after reading, and dates | So you can look back on past entries, and so the app can show your island and garden growing | Kept on your device until you delete it or delete the app. It is never deleted automatically. For months older than 12 months, the app also makes a monthly summary on the device (such as how often you picked each word) to draw your garden and look-back pages |
 | Letters to yourself, worries you set aside and the day to look at them again, and how you felt after a rest tool | So you can look at them again, and so the app can remind you on the day you chose | The app keeps only the latest 100 letters, 200 worries and 500 rest-tool feelings, and deletes the oldest ones on the device first |
 | Sleep notes and small plans | So you can look back at how things have been going | Kept until you delete them |
 | Flower diary (a short note for the day, up to 2 photos you choose, the flower you planted and how much it has grown), and the days you placed stones, wind chimes, lanterns or bricks along with the feeling names you chose | So you can look back on past days, and so the app can show your island growing. Only the photos you pick are copied into the app, and they are never sent to a server | When you delete them or delete the app |
-| Memory Hill: the name and one line for each memory place you create, notes you leave when you visit, notes you plant, the state of lamp and flower pictures, and whether a place is covered | So you can remember someone you have lost or a time that has passed. The app never asks what you lost, when or why, and it does not keep a count of your visits | Not included in the 12-month automatic cleanup. Kept until you delete them yourself, and deleted when you delete the app |
+| Memory Hill: the name and one line for each memory place you create, notes you leave when you visit, notes you plant, the state of lamp and flower pictures, and whether a place is covered | So you can remember someone you have lost or a time that has passed. The app never asks what you lost, when or why, and it does not keep a count of your visits | Kept until you delete them yourself, and deleted when you delete the app |
 | App settings and screen state: what the app calls you instead of your name, reminder times, whether the lock is on, sound settings, whether Horizon lights is on and the light shape you picked, your answer to whether you have children (yes / no / prefer not to say), the child marker of the linked children's app, the day you first saw the introduction, which evening question comes next, the day you started the stories, and flowers you placed at neighbor spots | To tailor the app to you | When you delete them or delete the app |
 | The result of checking your entries for words that suggest you may be in danger | So the app can show help numbers first if it sees words of distress. The check runs only on the device, and the app tells no one | Same as above |
 
@@ -89,7 +89,7 @@ Nothing you write, no feeling words and nothing from Memory Hill is shared. This
 
 ## 5. Backups (made by you)
 
-In Settings, "Make a backup file" lets you turn your records into **a file encrypted with a password you choose**, and save it wherever you like (your own cloud storage, email and so on). Memory Hill is included in the backup file. Flower diary photos are included both in the backup file and in iPhone's iCloud device backup. We never receive the file or the password, so if you lose the password, we cannot recover it for you.
+In Settings, "Make a backup file" lets you turn your records into **a file encrypted with a password you choose**, and save it wherever you like (your own cloud storage, email and so on). Memory Hill is included in the backup file. Flower diary photos and the drawings in your diary are included both in the backup file and in iPhone's iCloud device backup. We never receive the file or the password, so if you lose the password, we cannot recover it for you.
 
 - Android: app records are not included in the phone's automatic backup.
 - iPhone: if iCloud device backup is on, app records may be saved in your Apple account backup. This backup is managed by Apple. It is what lets you restore your records when you switch phones or reinstall the app.
@@ -115,7 +115,7 @@ If you use none of these features (Island visits, sign-in, Night Room, Horizon l
 ## 7. How to delete your information
 
 - **One entry:** on the records (calendar) screen, tap a date, tap "Delete this entry" and confirm once more. That day's journal entry is deleted and cannot be restored. Letters, worries, sleep notes and plans are deleted with "All records" below.
-- **Automatic cleanup:** the app cleans up on the device automatically, as described in the table in section 1. Memory Hill is never deleted automatically.
+- **Automatic cleanup:** only the records with a number limit in the section 1 table (letters, worries you set aside and rest-tool feelings) are deleted on the device, oldest first. Your journal and diary, and Memory Hill, are never deleted automatically.
 - **Memory Hill:** for each place you can choose "Delete" (confirmed twice, cannot be undone) or "Cover for a while" (hidden from view, not deleted), and you can delete the notes you left one line at a time.
 - **All records:** go to Settings, tap "Erase all records on this device" and confirm once more. Your records and settings are deleted from the device right away and cannot be restored. Only the app lock setting stays, so the app is never left unlocked.
 - **Island visits:** tap "Delete all neighbor-island data" under "Neighbor island settings" on the Neighbor islands screen, or "Erase all records on this device" in Settings, and your island and related information are deleted from the server right away. You can also delete the notes you left one at a time.
