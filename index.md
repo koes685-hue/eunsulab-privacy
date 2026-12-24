@@ -20,7 +20,7 @@ lang: ko
 
 ## 개인정보 처리방침
 
-은수랩의 세 앱은 모두 **회원 가입이 없고, 일기·사진·마음 기록을 운영자의 서버로 보내지 않습니다.** 「페블 앤 페탈(Pebble & Petal)」에서 이용자가 직접 켠 기능(섬 놀러 가기, 저녁 종 수평선 불빛)만 정해진 정보를 서버로 보냅니다. 앱마다 아래 안내를 읽어 주세요.
+은수랩의 세 앱은 모두 **회원 가입 없이 쓸 수 있고, 일기·사진·마음 기록을 운영자의 서버로 보내지 않습니다.** 「페블 앤 페탈(Pebble & Petal)」에서 이용자가 직접 고른 기능(로그인, 섬 놀러 가기, 밤 자리, 저녁 종 수평선 불빛)만 정해진 정보를 서버로 보냅니다. 앱마다 아래 안내를 읽어 주세요.
 
 - [페블 앤 페탈(Pebble & Petal)](maju-pause.html): 만 13세 이상 · [English](en/maju-pause.html)
 - [첫 얼굴](first-face.html): 0~3세 아기와 보호자
@@ -47,7 +47,7 @@ For questions, problems with an app, subscriptions and refunds, or privacy reque
 
 ### Privacy policy
 
-None of our apps has accounts, and none sends your diary, photos or feelings to our servers. Only the features you turn on yourself in Pebble & Petal (island visits and Horizon lights) send limited information to a server.
+You can use all of our apps without an account, and none of them sends your diary, photos or feelings to our servers. Only the features you choose to use in Pebble & Petal (sign-in, island visits, the Night Room and Horizon lights) send limited information to a server.
 
 - [Pebble & Petal Privacy Policy](en/maju-pause.html)
 
