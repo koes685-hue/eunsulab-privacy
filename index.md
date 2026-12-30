@@ -26,6 +26,7 @@ lang: ko
 - [첫 얼굴](first-face.html): 0~3세 아기와 보호자
 - [마주 마을](maju-village.html): 4~10세 아이와 보호자
 - [글무늬](geulmunui.html): 고등학생 국어 학습
+- [노베테라](novetera.html): 하루 두 편 교양 매거진
 
 운영: 은수랩
 
